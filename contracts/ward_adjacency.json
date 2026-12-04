@@ -1,0 +1,3111 @@
+{
+  "schema_version": "1.0.0",
+  "region": "bhopal",
+  "ward_count": 85,
+  "buffer_meters": 50.0,
+  "directed_edge_count": 488,
+  "undirected_edge_count": 244,
+  "barriers_applied": [
+    "Upper Lake (Bhojtal)"
+  ],
+  "adjacency": {
+    "BMC_01": [
+      {
+        "neighbor_id": "BMC_02",
+        "distance_km": 3.3025,
+        "raw_weight": 0.3028,
+        "weight": 0.367552
+      },
+      {
+        "neighbor_id": "BMC_06",
+        "distance_km": 3.8033,
+        "raw_weight": 0.262933,
+        "weight": 0.31916
+      },
+      {
+        "neighbor_id": "BMC_75",
+        "distance_km": 3.8745,
+        "raw_weight": 0.258095,
+        "weight": 0.313287
+      }
+    ],
+    "BMC_02": [
+      {
+        "neighbor_id": "BMC_01",
+        "distance_km": 3.3025,
+        "raw_weight": 0.3028,
+        "weight": 0.193306
+      },
+      {
+        "neighbor_id": "BMC_03",
+        "distance_km": 4.3803,
+        "raw_weight": 0.228297,
+        "weight": 0.145744
+      },
+      {
+        "neighbor_id": "BMC_04",
+        "distance_km": 2.9085,
+        "raw_weight": 0.343824,
+        "weight": 0.219496
+      },
+      {
+        "neighbor_id": "BMC_05",
+        "distance_km": 2.9215,
+        "raw_weight": 0.342285,
+        "weight": 0.218513
+      },
+      {
+        "neighbor_id": "BMC_06",
+        "distance_km": 2.8635,
+        "raw_weight": 0.349221,
+        "weight": 0.222941
+      }
+    ],
+    "BMC_03": [
+      {
+        "neighbor_id": "BMC_02",
+        "distance_km": 4.3803,
+        "raw_weight": 0.228297,
+        "weight": 0.501285
+      },
+      {
+        "neighbor_id": "BMC_04",
+        "distance_km": 4.4028,
+        "raw_weight": 0.227127,
+        "weight": 0.498715
+      }
+    ],
+    "BMC_04": [
+      {
+        "neighbor_id": "BMC_02",
+        "distance_km": 2.9085,
+        "raw_weight": 0.343824,
+        "weight": 0.255746
+      },
+      {
+        "neighbor_id": "BMC_03",
+        "distance_km": 4.4028,
+        "raw_weight": 0.227127,
+        "weight": 0.168943
+      },
+      {
+        "neighbor_id": "BMC_05",
+        "distance_km": 1.2929,
+        "raw_weight": 0.773448,
+        "weight": 0.575311
+      }
+    ],
+    "BMC_05": [
+      {
+        "neighbor_id": "BMC_02",
+        "distance_km": 2.9215,
+        "raw_weight": 0.342285,
+        "weight": 0.188804
+      },
+      {
+        "neighbor_id": "BMC_04",
+        "distance_km": 1.2929,
+        "raw_weight": 0.773448,
+        "weight": 0.426633
+      },
+      {
+        "neighbor_id": "BMC_06",
+        "distance_km": 2.5628,
+        "raw_weight": 0.390191,
+        "weight": 0.215229
+      },
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 3.2575,
+        "raw_weight": 0.306986,
+        "weight": 0.169333
+      }
+    ],
+    "BMC_06": [
+      {
+        "neighbor_id": "BMC_01",
+        "distance_km": 3.8033,
+        "raw_weight": 0.262933,
+        "weight": 0.106799
+      },
+      {
+        "neighbor_id": "BMC_02",
+        "distance_km": 2.8635,
+        "raw_weight": 0.349221,
+        "weight": 0.141848
+      },
+      {
+        "neighbor_id": "BMC_05",
+        "distance_km": 2.5628,
+        "raw_weight": 0.390191,
+        "weight": 0.15849
+      },
+      {
+        "neighbor_id": "BMC_07",
+        "distance_km": 2.0064,
+        "raw_weight": 0.498397,
+        "weight": 0.202441
+      },
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 3.4192,
+        "raw_weight": 0.292462,
+        "weight": 0.118794
+      },
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 2.7161,
+        "raw_weight": 0.368177,
+        "weight": 0.149548
+      },
+      {
+        "neighbor_id": "BMC_75",
+        "distance_km": 3.3272,
+        "raw_weight": 0.300554,
+        "weight": 0.12208
+      }
+    ],
+    "BMC_07": [
+      {
+        "neighbor_id": "BMC_06",
+        "distance_km": 2.0064,
+        "raw_weight": 0.498397,
+        "weight": 0.149229
+      },
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 1.4475,
+        "raw_weight": 0.690835,
+        "weight": 0.206849
+      },
+      {
+        "neighbor_id": "BMC_10",
+        "distance_km": 1.0178,
+        "raw_weight": 0.982474,
+        "weight": 0.294171
+      },
+      {
+        "neighbor_id": "BMC_11",
+        "distance_km": 1.3885,
+        "raw_weight": 0.720187,
+        "weight": 0.215637
+      },
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 2.2326,
+        "raw_weight": 0.447916,
+        "weight": 0.134114
+      }
+    ],
+    "BMC_08": [
+      {
+        "neighbor_id": "BMC_05",
+        "distance_km": 3.2575,
+        "raw_weight": 0.306986,
+        "weight": 0.072022
+      },
+      {
+        "neighbor_id": "BMC_06",
+        "distance_km": 3.4192,
+        "raw_weight": 0.292462,
+        "weight": 0.068614
+      },
+      {
+        "neighbor_id": "BMC_07",
+        "distance_km": 1.4475,
+        "raw_weight": 0.690835,
+        "weight": 0.162076
+      },
+      {
+        "neighbor_id": "BMC_09",
+        "distance_km": 2.2692,
+        "raw_weight": 0.440679,
+        "weight": 0.103387
+      },
+      {
+        "neighbor_id": "BMC_10",
+        "distance_km": 1.6197,
+        "raw_weight": 0.617409,
+        "weight": 0.14485
+      },
+      {
+        "neighbor_id": "BMC_11",
+        "distance_km": 2.2452,
+        "raw_weight": 0.445387,
+        "weight": 0.104492
+      },
+      {
+        "neighbor_id": "BMC_21",
+        "distance_km": 2.1367,
+        "raw_weight": 0.468001,
+        "weight": 0.109797
+      },
+      {
+        "neighbor_id": "BMC_22",
+        "distance_km": 2.372,
+        "raw_weight": 0.421592,
+        "weight": 0.098909
+      },
+      {
+        "neighbor_id": "BMC_24",
+        "distance_km": 1.7269,
+        "raw_weight": 0.579061,
+        "weight": 0.135853
+      }
+    ],
+    "BMC_09": [
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 2.2692,
+        "raw_weight": 0.440679,
+        "weight": 0.076982
+      },
+      {
+        "neighbor_id": "BMC_11",
+        "distance_km": 1.4524,
+        "raw_weight": 0.688514,
+        "weight": 0.120276
+      },
+      {
+        "neighbor_id": "BMC_14",
+        "distance_km": 0.7481,
+        "raw_weight": 1.336652,
+        "weight": 0.233499
+      },
+      {
+        "neighbor_id": "BMC_17",
+        "distance_km": 0.852,
+        "raw_weight": 1.173772,
+        "weight": 0.205046
+      },
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 1.0689,
+        "raw_weight": 0.935502,
+        "weight": 0.163423
+      },
+      {
+        "neighbor_id": "BMC_21",
+        "distance_km": 0.8701,
+        "raw_weight": 1.149313,
+        "weight": 0.200773
+      }
+    ],
+    "BMC_10": [
+      {
+        "neighbor_id": "BMC_07",
+        "distance_km": 1.0178,
+        "raw_weight": 0.982474,
+        "weight": 0.307659
+      },
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 1.6197,
+        "raw_weight": 0.617409,
+        "weight": 0.19334
+      },
+      {
+        "neighbor_id": "BMC_11",
+        "distance_km": 0.6275,
+        "raw_weight": 1.593502,
+        "weight": 0.499001
+      }
+    ],
+    "BMC_11": [
+      {
+        "neighbor_id": "BMC_07",
+        "distance_km": 1.3885,
+        "raw_weight": 0.720187,
+        "weight": 0.134826
+      },
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 2.2452,
+        "raw_weight": 0.445387,
+        "weight": 0.083381
+      },
+      {
+        "neighbor_id": "BMC_09",
+        "distance_km": 1.4524,
+        "raw_weight": 0.688514,
+        "weight": 0.128896
+      },
+      {
+        "neighbor_id": "BMC_10",
+        "distance_km": 0.6275,
+        "raw_weight": 1.593502,
+        "weight": 0.298319
+      },
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 0.9247,
+        "raw_weight": 1.08146,
+        "weight": 0.202459
+      },
+      {
+        "neighbor_id": "BMC_14",
+        "distance_km": 1.2307,
+        "raw_weight": 0.812563,
+        "weight": 0.152119
+      }
+    ],
+    "BMC_12": [
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 0.9162,
+        "raw_weight": 1.091522,
+        "weight": 0.316939
+      },
+      {
+        "neighbor_id": "BMC_16",
+        "distance_km": 1.5071,
+        "raw_weight": 0.663545,
+        "weight": 0.19267
+      },
+      {
+        "neighbor_id": "BMC_75",
+        "distance_km": 2.1431,
+        "raw_weight": 0.466622,
+        "weight": 0.13549
+      },
+      {
+        "neighbor_id": "BMC_77",
+        "distance_km": 0.8182,
+        "raw_weight": 1.222264,
+        "weight": 0.354901
+      }
+    ],
+    "BMC_13": [
+      {
+        "neighbor_id": "BMC_06",
+        "distance_km": 2.7161,
+        "raw_weight": 0.368177,
+        "weight": 0.069464
+      },
+      {
+        "neighbor_id": "BMC_07",
+        "distance_km": 2.2326,
+        "raw_weight": 0.447916,
+        "weight": 0.084508
+      },
+      {
+        "neighbor_id": "BMC_11",
+        "distance_km": 0.9247,
+        "raw_weight": 1.08146,
+        "weight": 0.204039
+      },
+      {
+        "neighbor_id": "BMC_12",
+        "distance_km": 0.9162,
+        "raw_weight": 1.091522,
+        "weight": 0.205937
+      },
+      {
+        "neighbor_id": "BMC_14",
+        "distance_km": 1.2507,
+        "raw_weight": 0.799572,
+        "weight": 0.150855
+      },
+      {
+        "neighbor_id": "BMC_15",
+        "distance_km": 1.6979,
+        "raw_weight": 0.588973,
+        "weight": 0.111121
+      },
+      {
+        "neighbor_id": "BMC_16",
+        "distance_km": 1.917,
+        "raw_weight": 0.521648,
+        "weight": 0.098419
+      },
+      {
+        "neighbor_id": "BMC_75",
+        "distance_km": 2.4938,
+        "raw_weight": 0.400994,
+        "weight": 0.075656
+      }
+    ],
+    "BMC_14": [
+      {
+        "neighbor_id": "BMC_09",
+        "distance_km": 0.7481,
+        "raw_weight": 1.336652,
+        "weight": 0.248741
+      },
+      {
+        "neighbor_id": "BMC_11",
+        "distance_km": 1.2307,
+        "raw_weight": 0.812563,
+        "weight": 0.151212
+      },
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 1.2507,
+        "raw_weight": 0.799572,
+        "weight": 0.148794
+      },
+      {
+        "neighbor_id": "BMC_15",
+        "distance_km": 0.8189,
+        "raw_weight": 1.221161,
+        "weight": 0.227249
+      },
+      {
+        "neighbor_id": "BMC_17",
+        "distance_km": 0.8308,
+        "raw_weight": 1.203729,
+        "weight": 0.224005
+      }
+    ],
+    "BMC_15": [
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 1.6979,
+        "raw_weight": 0.588973,
+        "weight": 0.111523
+      },
+      {
+        "neighbor_id": "BMC_14",
+        "distance_km": 0.8189,
+        "raw_weight": 1.221161,
+        "weight": 0.231229
+      },
+      {
+        "neighbor_id": "BMC_16",
+        "distance_km": 0.4809,
+        "raw_weight": 2.079567,
+        "weight": 0.393769
+      },
+      {
+        "neighbor_id": "BMC_17",
+        "distance_km": 0.7187,
+        "raw_weight": 1.39148,
+        "weight": 0.263479
+      }
+    ],
+    "BMC_16": [
+      {
+        "neighbor_id": "BMC_12",
+        "distance_km": 1.5071,
+        "raw_weight": 0.663545,
+        "weight": 0.109791
+      },
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 1.917,
+        "raw_weight": 0.521648,
+        "weight": 0.086313
+      },
+      {
+        "neighbor_id": "BMC_15",
+        "distance_km": 0.4809,
+        "raw_weight": 2.079567,
+        "weight": 0.344089
+      },
+      {
+        "neighbor_id": "BMC_17",
+        "distance_km": 1.132,
+        "raw_weight": 0.883389,
+        "weight": 0.146167
+      },
+      {
+        "neighbor_id": "BMC_18",
+        "distance_km": 1.1753,
+        "raw_weight": 0.850882,
+        "weight": 0.140788
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 2.8999,
+        "raw_weight": 0.344843,
+        "weight": 0.057058
+      },
+      {
+        "neighbor_id": "BMC_77",
+        "distance_km": 1.4289,
+        "raw_weight": 0.699818,
+        "weight": 0.115793
+      }
+    ],
+    "BMC_17": [
+      {
+        "neighbor_id": "BMC_09",
+        "distance_km": 0.852,
+        "raw_weight": 1.173772,
+        "weight": 0.165054
+      },
+      {
+        "neighbor_id": "BMC_14",
+        "distance_km": 0.8308,
+        "raw_weight": 1.203729,
+        "weight": 0.169267
+      },
+      {
+        "neighbor_id": "BMC_15",
+        "distance_km": 0.7187,
+        "raw_weight": 1.39148,
+        "weight": 0.195668
+      },
+      {
+        "neighbor_id": "BMC_16",
+        "distance_km": 1.132,
+        "raw_weight": 0.883389,
+        "weight": 0.124221
+      },
+      {
+        "neighbor_id": "BMC_18",
+        "distance_km": 0.7172,
+        "raw_weight": 1.394315,
+        "weight": 0.196067
+      },
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 0.9392,
+        "raw_weight": 1.064742,
+        "weight": 0.149723
+      }
+    ],
+    "BMC_18": [
+      {
+        "neighbor_id": "BMC_16",
+        "distance_km": 1.1753,
+        "raw_weight": 0.850882,
+        "weight": 0.135403
+      },
+      {
+        "neighbor_id": "BMC_17",
+        "distance_km": 0.7172,
+        "raw_weight": 1.394315,
+        "weight": 0.221882
+      },
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 1.0775,
+        "raw_weight": 0.928077,
+        "weight": 0.147688
+      },
+      {
+        "neighbor_id": "BMC_20",
+        "distance_km": 1.3676,
+        "raw_weight": 0.731202,
+        "weight": 0.116358
+      },
+      {
+        "neighbor_id": "BMC_36",
+        "distance_km": 0.8101,
+        "raw_weight": 1.234469,
+        "weight": 0.196445
+      },
+      {
+        "neighbor_id": "BMC_37",
+        "distance_km": 1.1385,
+        "raw_weight": 0.878344,
+        "weight": 0.139774
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 3.7487,
+        "raw_weight": 0.266759,
+        "weight": 0.04245
+      }
+    ],
+    "BMC_19": [
+      {
+        "neighbor_id": "BMC_09",
+        "distance_km": 1.0689,
+        "raw_weight": 0.935502,
+        "weight": 0.086014
+      },
+      {
+        "neighbor_id": "BMC_17",
+        "distance_km": 0.9392,
+        "raw_weight": 1.064742,
+        "weight": 0.097897
+      },
+      {
+        "neighbor_id": "BMC_18",
+        "distance_km": 1.0775,
+        "raw_weight": 0.928077,
+        "weight": 0.085331
+      },
+      {
+        "neighbor_id": "BMC_20",
+        "distance_km": 0.2907,
+        "raw_weight": 3.440158,
+        "weight": 0.316302
+      },
+      {
+        "neighbor_id": "BMC_21",
+        "distance_km": 0.7228,
+        "raw_weight": 1.383486,
+        "weight": 0.127203
+      },
+      {
+        "neighbor_id": "BMC_23",
+        "distance_km": 0.7423,
+        "raw_weight": 1.347233,
+        "weight": 0.12387
+      },
+      {
+        "neighbor_id": "BMC_35",
+        "distance_km": 1.1138,
+        "raw_weight": 0.897838,
+        "weight": 0.082551
+      },
+      {
+        "neighbor_id": "BMC_36",
+        "distance_km": 1.1375,
+        "raw_weight": 0.879159,
+        "weight": 0.080833
+      }
+    ],
+    "BMC_20": [
+      {
+        "neighbor_id": "BMC_18",
+        "distance_km": 1.3676,
+        "raw_weight": 0.731202,
+        "weight": 0.080228
+      },
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 0.2907,
+        "raw_weight": 3.440158,
+        "weight": 0.377456
+      },
+      {
+        "neighbor_id": "BMC_21",
+        "distance_km": 0.4979,
+        "raw_weight": 2.008383,
+        "weight": 0.220361
+      },
+      {
+        "neighbor_id": "BMC_22",
+        "distance_km": 0.8053,
+        "raw_weight": 1.241806,
+        "weight": 0.136251
+      },
+      {
+        "neighbor_id": "BMC_23",
+        "distance_km": 0.5908,
+        "raw_weight": 1.692526,
+        "weight": 0.185705
+      }
+    ],
+    "BMC_21": [
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 2.1367,
+        "raw_weight": 0.468001,
+        "weight": 0.074534
+      },
+      {
+        "neighbor_id": "BMC_09",
+        "distance_km": 0.8701,
+        "raw_weight": 1.149313,
+        "weight": 0.183039
+      },
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 0.7228,
+        "raw_weight": 1.383486,
+        "weight": 0.220333
+      },
+      {
+        "neighbor_id": "BMC_20",
+        "distance_km": 0.4979,
+        "raw_weight": 2.008383,
+        "weight": 0.319854
+      },
+      {
+        "neighbor_id": "BMC_22",
+        "distance_km": 0.7875,
+        "raw_weight": 1.269879,
+        "weight": 0.20224
+      }
+    ],
+    "BMC_22": [
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 2.372,
+        "raw_weight": 0.421592,
+        "weight": 0.071241
+      },
+      {
+        "neighbor_id": "BMC_20",
+        "distance_km": 0.8053,
+        "raw_weight": 1.241806,
+        "weight": 0.209842
+      },
+      {
+        "neighbor_id": "BMC_21",
+        "distance_km": 0.7875,
+        "raw_weight": 1.269879,
+        "weight": 0.214585
+      },
+      {
+        "neighbor_id": "BMC_23",
+        "distance_km": 0.6124,
+        "raw_weight": 1.633021,
+        "weight": 0.27595
+      },
+      {
+        "neighbor_id": "BMC_24",
+        "distance_km": 2.2542,
+        "raw_weight": 0.44361,
+        "weight": 0.074962
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 1.1014,
+        "raw_weight": 0.907915,
+        "weight": 0.15342
+      }
+    ],
+    "BMC_23": [
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 0.7423,
+        "raw_weight": 1.347233,
+        "weight": 0.192753
+      },
+      {
+        "neighbor_id": "BMC_20",
+        "distance_km": 0.5908,
+        "raw_weight": 1.692526,
+        "weight": 0.242155
+      },
+      {
+        "neighbor_id": "BMC_22",
+        "distance_km": 0.6124,
+        "raw_weight": 1.633021,
+        "weight": 0.233641
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 1.0244,
+        "raw_weight": 0.976174,
+        "weight": 0.139664
+      },
+      {
+        "neighbor_id": "BMC_35",
+        "distance_km": 0.746,
+        "raw_weight": 1.340483,
+        "weight": 0.191787
+      }
+    ],
+    "BMC_24": [
+      {
+        "neighbor_id": "BMC_08",
+        "distance_km": 1.7269,
+        "raw_weight": 0.579061,
+        "weight": 0.191245
+      },
+      {
+        "neighbor_id": "BMC_22",
+        "distance_km": 2.2542,
+        "raw_weight": 0.44361,
+        "weight": 0.14651
+      },
+      {
+        "neighbor_id": "BMC_25",
+        "distance_km": 1.2554,
+        "raw_weight": 0.796552,
+        "weight": 0.263076
+      },
+      {
+        "neighbor_id": "BMC_26",
+        "distance_km": 3.8989,
+        "raw_weight": 0.256481,
+        "weight": 0.084708
+      },
+      {
+        "neighbor_id": "BMC_32",
+        "distance_km": 1.7084,
+        "raw_weight": 0.585358,
+        "weight": 0.193325
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 2.7264,
+        "raw_weight": 0.36678,
+        "weight": 0.121136
+      }
+    ],
+    "BMC_25": [
+      {
+        "neighbor_id": "BMC_24",
+        "distance_km": 1.2554,
+        "raw_weight": 0.796552,
+        "weight": 0.342708
+      },
+      {
+        "neighbor_id": "BMC_26",
+        "distance_km": 3.9895,
+        "raw_weight": 0.25066,
+        "weight": 0.107844
+      },
+      {
+        "neighbor_id": "BMC_32",
+        "distance_km": 0.783,
+        "raw_weight": 1.277074,
+        "weight": 0.549448
+      }
+    ],
+    "BMC_26": [
+      {
+        "neighbor_id": "BMC_24",
+        "distance_km": 3.8989,
+        "raw_weight": 0.256481,
+        "weight": 0.188646
+      },
+      {
+        "neighbor_id": "BMC_25",
+        "distance_km": 3.9895,
+        "raw_weight": 0.25066,
+        "weight": 0.184365
+      },
+      {
+        "neighbor_id": "BMC_27",
+        "distance_km": 4.157,
+        "raw_weight": 0.240555,
+        "weight": 0.176933
+      },
+      {
+        "neighbor_id": "BMC_28",
+        "distance_km": 4.7761,
+        "raw_weight": 0.209378,
+        "weight": 0.154001
+      },
+      {
+        "neighbor_id": "BMC_29",
+        "distance_km": 5.1905,
+        "raw_weight": 0.192658,
+        "weight": 0.141703
+      },
+      {
+        "neighbor_id": "BMC_32",
+        "distance_km": 4.7652,
+        "raw_weight": 0.209854,
+        "weight": 0.154351
+      }
+    ],
+    "BMC_27": [
+      {
+        "neighbor_id": "BMC_26",
+        "distance_km": 4.157,
+        "raw_weight": 0.240555,
+        "weight": 0.135945
+      },
+      {
+        "neighbor_id": "BMC_28",
+        "distance_km": 0.9089,
+        "raw_weight": 1.100244,
+        "weight": 0.621781
+      },
+      {
+        "neighbor_id": "BMC_29",
+        "distance_km": 2.3326,
+        "raw_weight": 0.428704,
+        "weight": 0.242274
+      }
+    ],
+    "BMC_28": [
+      {
+        "neighbor_id": "BMC_26",
+        "distance_km": 4.7761,
+        "raw_weight": 0.209378,
+        "weight": 0.057675
+      },
+      {
+        "neighbor_id": "BMC_27",
+        "distance_km": 0.9089,
+        "raw_weight": 1.100244,
+        "weight": 0.303069
+      },
+      {
+        "neighbor_id": "BMC_29",
+        "distance_km": 2.9886,
+        "raw_weight": 0.334599,
+        "weight": 0.092167
+      },
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 2.3997,
+        "raw_weight": 0.416725,
+        "weight": 0.11479
+      },
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 1.6288,
+        "raw_weight": 0.613958,
+        "weight": 0.169119
+      },
+      {
+        "neighbor_id": "BMC_32",
+        "distance_km": 1.0466,
+        "raw_weight": 0.955433,
+        "weight": 0.26318
+      }
+    ],
+    "BMC_29": [
+      {
+        "neighbor_id": "BMC_26",
+        "distance_km": 5.1905,
+        "raw_weight": 0.192658,
+        "weight": 0.083687
+      },
+      {
+        "neighbor_id": "BMC_27",
+        "distance_km": 2.3326,
+        "raw_weight": 0.428704,
+        "weight": 0.18622
+      },
+      {
+        "neighbor_id": "BMC_28",
+        "distance_km": 2.9886,
+        "raw_weight": 0.334599,
+        "weight": 0.145343
+      },
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 2.7099,
+        "raw_weight": 0.369019,
+        "weight": 0.160294
+      },
+      {
+        "neighbor_id": "BMC_47",
+        "distance_km": 3.6642,
+        "raw_weight": 0.272909,
+        "weight": 0.118546
+      },
+      {
+        "neighbor_id": "BMC_80",
+        "distance_km": 2.0319,
+        "raw_weight": 0.492158,
+        "weight": 0.213783
+      },
+      {
+        "neighbor_id": "BMC_81",
+        "distance_km": 4.7151,
+        "raw_weight": 0.212086,
+        "weight": 0.092126
+      }
+    ],
+    "BMC_30": [
+      {
+        "neighbor_id": "BMC_28",
+        "distance_km": 2.3997,
+        "raw_weight": 0.416725,
+        "weight": 0.084798
+      },
+      {
+        "neighbor_id": "BMC_29",
+        "distance_km": 2.7099,
+        "raw_weight": 0.369019,
+        "weight": 0.07509
+      },
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 2.7128,
+        "raw_weight": 0.368621,
+        "weight": 0.075009
+      },
+      {
+        "neighbor_id": "BMC_32",
+        "distance_km": 3.2481,
+        "raw_weight": 0.30787,
+        "weight": 0.062647
+      },
+      {
+        "neighbor_id": "BMC_46",
+        "distance_km": 2.0214,
+        "raw_weight": 0.494704,
+        "weight": 0.100666
+      },
+      {
+        "neighbor_id": "BMC_47",
+        "distance_km": 1.1596,
+        "raw_weight": 0.862389,
+        "weight": 0.175485
+      },
+      {
+        "neighbor_id": "BMC_48",
+        "distance_km": 1.5182,
+        "raw_weight": 0.658675,
+        "weight": 0.134032
+      },
+      {
+        "neighbor_id": "BMC_51",
+        "distance_km": 1.9291,
+        "raw_weight": 0.518375,
+        "weight": 0.105482
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 5.2901,
+        "raw_weight": 0.189031,
+        "weight": 0.038465
+      },
+      {
+        "neighbor_id": "BMC_80",
+        "distance_km": 2.3058,
+        "raw_weight": 0.433692,
+        "weight": 0.088251
+      },
+      {
+        "neighbor_id": "BMC_82",
+        "distance_km": 3.3872,
+        "raw_weight": 0.295228,
+        "weight": 0.060075
+      }
+    ],
+    "BMC_31": [
+      {
+        "neighbor_id": "BMC_28",
+        "distance_km": 1.6288,
+        "raw_weight": 0.613958,
+        "weight": 0.125211
+      },
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 2.7128,
+        "raw_weight": 0.368621,
+        "weight": 0.075177
+      },
+      {
+        "neighbor_id": "BMC_32",
+        "distance_km": 1.341,
+        "raw_weight": 0.745697,
+        "weight": 0.152078
+      },
+      {
+        "neighbor_id": "BMC_33",
+        "distance_km": 1.063,
+        "raw_weight": 0.940753,
+        "weight": 0.191858
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 1.7091,
+        "raw_weight": 0.585119,
+        "weight": 0.11933
+      },
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 2.1847,
+        "raw_weight": 0.457719,
+        "weight": 0.093348
+      },
+      {
+        "neighbor_id": "BMC_46",
+        "distance_km": 1.5563,
+        "raw_weight": 0.642567,
+        "weight": 0.131046
+      },
+      {
+        "neighbor_id": "BMC_47",
+        "distance_km": 1.8217,
+        "raw_weight": 0.548949,
+        "weight": 0.111953
+      }
+    ],
+    "BMC_32": [
+      {
+        "neighbor_id": "BMC_24",
+        "distance_km": 1.7084,
+        "raw_weight": 0.585358,
+        "weight": 0.128875
+      },
+      {
+        "neighbor_id": "BMC_25",
+        "distance_km": 0.783,
+        "raw_weight": 1.277074,
+        "weight": 0.281167
+      },
+      {
+        "neighbor_id": "BMC_26",
+        "distance_km": 4.7652,
+        "raw_weight": 0.209854,
+        "weight": 0.046202
+      },
+      {
+        "neighbor_id": "BMC_28",
+        "distance_km": 1.0466,
+        "raw_weight": 0.955433,
+        "weight": 0.210353
+      },
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 3.2481,
+        "raw_weight": 0.30787,
+        "weight": 0.067782
+      },
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 1.341,
+        "raw_weight": 0.745697,
+        "weight": 0.164176
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 2.1703,
+        "raw_weight": 0.460766,
+        "weight": 0.101444
+      }
+    ],
+    "BMC_33": [
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 1.063,
+        "raw_weight": 0.940753,
+        "weight": 0.364201
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 1.2536,
+        "raw_weight": 0.797713,
+        "weight": 0.308824
+      },
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 1.184,
+        "raw_weight": 0.844597,
+        "weight": 0.326975
+      }
+    ],
+    "BMC_34": [
+      {
+        "neighbor_id": "BMC_22",
+        "distance_km": 1.1014,
+        "raw_weight": 0.907915,
+        "weight": 0.14336
+      },
+      {
+        "neighbor_id": "BMC_23",
+        "distance_km": 1.0244,
+        "raw_weight": 0.976174,
+        "weight": 0.154138
+      },
+      {
+        "neighbor_id": "BMC_24",
+        "distance_km": 2.7264,
+        "raw_weight": 0.36678,
+        "weight": 0.057915
+      },
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 1.7091,
+        "raw_weight": 0.585119,
+        "weight": 0.09239
+      },
+      {
+        "neighbor_id": "BMC_32",
+        "distance_km": 2.1703,
+        "raw_weight": 0.460766,
+        "weight": 0.072755
+      },
+      {
+        "neighbor_id": "BMC_33",
+        "distance_km": 1.2536,
+        "raw_weight": 0.797713,
+        "weight": 0.125959
+      },
+      {
+        "neighbor_id": "BMC_35",
+        "distance_km": 1.1257,
+        "raw_weight": 0.888342,
+        "weight": 0.140269
+      },
+      {
+        "neighbor_id": "BMC_42",
+        "distance_km": 1.1675,
+        "raw_weight": 0.85656,
+        "weight": 0.135251
+      },
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 2.0253,
+        "raw_weight": 0.493743,
+        "weight": 0.077962
+      }
+    ],
+    "BMC_35": [
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 1.1138,
+        "raw_weight": 0.897838,
+        "weight": 0.105984
+      },
+      {
+        "neighbor_id": "BMC_23",
+        "distance_km": 0.746,
+        "raw_weight": 1.340483,
+        "weight": 0.158235
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 1.1257,
+        "raw_weight": 0.888342,
+        "weight": 0.104863
+      },
+      {
+        "neighbor_id": "BMC_36",
+        "distance_km": 0.972,
+        "raw_weight": 1.028843,
+        "weight": 0.121448
+      },
+      {
+        "neighbor_id": "BMC_39",
+        "distance_km": 0.822,
+        "raw_weight": 1.216559,
+        "weight": 0.143607
+      },
+      {
+        "neighbor_id": "BMC_40",
+        "distance_km": 0.5613,
+        "raw_weight": 1.781492,
+        "weight": 0.210293
+      },
+      {
+        "neighbor_id": "BMC_42",
+        "distance_km": 0.7588,
+        "raw_weight": 1.3179,
+        "weight": 0.155569
+      }
+    ],
+    "BMC_36": [
+      {
+        "neighbor_id": "BMC_18",
+        "distance_km": 0.8101,
+        "raw_weight": 1.234469,
+        "weight": 0.151088
+      },
+      {
+        "neighbor_id": "BMC_19",
+        "distance_km": 1.1375,
+        "raw_weight": 0.879159,
+        "weight": 0.107602
+      },
+      {
+        "neighbor_id": "BMC_35",
+        "distance_km": 0.972,
+        "raw_weight": 1.028843,
+        "weight": 0.125922
+      },
+      {
+        "neighbor_id": "BMC_37",
+        "distance_km": 1.1496,
+        "raw_weight": 0.869867,
+        "weight": 0.106464
+      },
+      {
+        "neighbor_id": "BMC_38",
+        "distance_km": 1.2709,
+        "raw_weight": 0.786818,
+        "weight": 0.0963
+      },
+      {
+        "neighbor_id": "BMC_39",
+        "distance_km": 0.4868,
+        "raw_weight": 2.054195,
+        "weight": 0.251416
+      },
+      {
+        "neighbor_id": "BMC_40",
+        "distance_km": 0.7592,
+        "raw_weight": 1.317154,
+        "weight": 0.161208
+      }
+    ],
+    "BMC_37": [
+      {
+        "neighbor_id": "BMC_18",
+        "distance_km": 1.1385,
+        "raw_weight": 0.878344,
+        "weight": 0.259812
+      },
+      {
+        "neighbor_id": "BMC_36",
+        "distance_km": 1.1496,
+        "raw_weight": 0.869867,
+        "weight": 0.257305
+      },
+      {
+        "neighbor_id": "BMC_38",
+        "distance_km": 1.0258,
+        "raw_weight": 0.974811,
+        "weight": 0.288347
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 2.9075,
+        "raw_weight": 0.343937,
+        "weight": 0.101736
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 3.1874,
+        "raw_weight": 0.313731,
+        "weight": 0.092801
+      }
+    ],
+    "BMC_38": [
+      {
+        "neighbor_id": "BMC_36",
+        "distance_km": 1.2709,
+        "raw_weight": 0.786818,
+        "weight": 0.126084
+      },
+      {
+        "neighbor_id": "BMC_37",
+        "distance_km": 1.0258,
+        "raw_weight": 0.974811,
+        "weight": 0.156209
+      },
+      {
+        "neighbor_id": "BMC_39",
+        "distance_km": 1.0783,
+        "raw_weight": 0.927404,
+        "weight": 0.148612
+      },
+      {
+        "neighbor_id": "BMC_41",
+        "distance_km": 1.1772,
+        "raw_weight": 0.849483,
+        "weight": 0.136125
+      },
+      {
+        "neighbor_id": "BMC_69",
+        "distance_km": 0.9353,
+        "raw_weight": 1.069183,
+        "weight": 0.171331
+      },
+      {
+        "neighbor_id": "BMC_71",
+        "distance_km": 0.7633,
+        "raw_weight": 1.310029,
+        "weight": 0.209926
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 3.0987,
+        "raw_weight": 0.322714,
+        "weight": 0.051713
+      }
+    ],
+    "BMC_39": [
+      {
+        "neighbor_id": "BMC_35",
+        "distance_km": 0.822,
+        "raw_weight": 1.216559,
+        "weight": 0.132097
+      },
+      {
+        "neighbor_id": "BMC_36",
+        "distance_km": 0.4868,
+        "raw_weight": 2.054195,
+        "weight": 0.22305
+      },
+      {
+        "neighbor_id": "BMC_38",
+        "distance_km": 1.0783,
+        "raw_weight": 0.927404,
+        "weight": 0.1007
+      },
+      {
+        "neighbor_id": "BMC_40",
+        "distance_km": 0.3611,
+        "raw_weight": 2.769696,
+        "weight": 0.300741
+      },
+      {
+        "neighbor_id": "BMC_41",
+        "distance_km": 0.753,
+        "raw_weight": 1.327981,
+        "weight": 0.144196
+      },
+      {
+        "neighbor_id": "BMC_69",
+        "distance_km": 1.0944,
+        "raw_weight": 0.913724,
+        "weight": 0.099215
+      }
+    ],
+    "BMC_40": [
+      {
+        "neighbor_id": "BMC_35",
+        "distance_km": 0.5613,
+        "raw_weight": 1.781492,
+        "weight": 0.201022
+      },
+      {
+        "neighbor_id": "BMC_36",
+        "distance_km": 0.7592,
+        "raw_weight": 1.317154,
+        "weight": 0.148626
+      },
+      {
+        "neighbor_id": "BMC_39",
+        "distance_km": 0.3611,
+        "raw_weight": 2.769696,
+        "weight": 0.31253
+      },
+      {
+        "neighbor_id": "BMC_41",
+        "distance_km": 0.6139,
+        "raw_weight": 1.628905,
+        "weight": 0.183804
+      },
+      {
+        "neighbor_id": "BMC_42",
+        "distance_km": 0.7326,
+        "raw_weight": 1.364937,
+        "weight": 0.154018
+      }
+    ],
+    "BMC_41": [
+      {
+        "neighbor_id": "BMC_38",
+        "distance_km": 1.1772,
+        "raw_weight": 0.849483,
+        "weight": 0.104215
+      },
+      {
+        "neighbor_id": "BMC_39",
+        "distance_km": 0.753,
+        "raw_weight": 1.327981,
+        "weight": 0.162917
+      },
+      {
+        "neighbor_id": "BMC_40",
+        "distance_km": 0.6139,
+        "raw_weight": 1.628905,
+        "weight": 0.199834
+      },
+      {
+        "neighbor_id": "BMC_42",
+        "distance_km": 0.7522,
+        "raw_weight": 1.32945,
+        "weight": 0.163097
+      },
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 1.7796,
+        "raw_weight": 0.561929,
+        "weight": 0.068938
+      },
+      {
+        "neighbor_id": "BMC_69",
+        "distance_km": 0.5416,
+        "raw_weight": 1.846228,
+        "weight": 0.226495
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 1.6466,
+        "raw_weight": 0.607304,
+        "weight": 0.074504
+      }
+    ],
+    "BMC_42": [
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 1.1675,
+        "raw_weight": 0.85656,
+        "weight": 0.154532
+      },
+      {
+        "neighbor_id": "BMC_35",
+        "distance_km": 0.7588,
+        "raw_weight": 1.3179,
+        "weight": 0.237762
+      },
+      {
+        "neighbor_id": "BMC_40",
+        "distance_km": 0.7326,
+        "raw_weight": 1.364937,
+        "weight": 0.246248
+      },
+      {
+        "neighbor_id": "BMC_41",
+        "distance_km": 0.7522,
+        "raw_weight": 1.32945,
+        "weight": 0.239846
+      },
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 1.4835,
+        "raw_weight": 0.674089,
+        "weight": 0.121612
+      }
+    ],
+    "BMC_43": [
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 2.1847,
+        "raw_weight": 0.457719,
+        "weight": 0.076185
+      },
+      {
+        "neighbor_id": "BMC_33",
+        "distance_km": 1.184,
+        "raw_weight": 0.844597,
+        "weight": 0.140579
+      },
+      {
+        "neighbor_id": "BMC_34",
+        "distance_km": 2.0253,
+        "raw_weight": 0.493743,
+        "weight": 0.082181
+      },
+      {
+        "neighbor_id": "BMC_41",
+        "distance_km": 1.7796,
+        "raw_weight": 0.561929,
+        "weight": 0.09353
+      },
+      {
+        "neighbor_id": "BMC_42",
+        "distance_km": 1.4835,
+        "raw_weight": 0.674089,
+        "weight": 0.112199
+      },
+      {
+        "neighbor_id": "BMC_44",
+        "distance_km": 1.1996,
+        "raw_weight": 0.83362,
+        "weight": 0.138752
+      },
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 2.2838,
+        "raw_weight": 0.437863,
+        "weight": 0.07288
+      },
+      {
+        "neighbor_id": "BMC_46",
+        "distance_km": 1.9545,
+        "raw_weight": 0.511634,
+        "weight": 0.085159
+      },
+      {
+        "neighbor_id": "BMC_58",
+        "distance_km": 1.3926,
+        "raw_weight": 0.718087,
+        "weight": 0.119522
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 2.1065,
+        "raw_weight": 0.474717,
+        "weight": 0.079014
+      }
+    ],
+    "BMC_44": [
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 1.1996,
+        "raw_weight": 0.83362,
+        "weight": 0.208835
+      },
+      {
+        "neighbor_id": "BMC_58",
+        "distance_km": 1.5278,
+        "raw_weight": 0.65452,
+        "weight": 0.163967
+      },
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 2.3266,
+        "raw_weight": 0.429817,
+        "weight": 0.107676
+      },
+      {
+        "neighbor_id": "BMC_69",
+        "distance_km": 1.0034,
+        "raw_weight": 0.996603,
+        "weight": 0.249664
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 0.9283,
+        "raw_weight": 1.07721,
+        "weight": 0.269858
+      }
+    ],
+    "BMC_45": [
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 2.2838,
+        "raw_weight": 0.437863,
+        "weight": 0.104039
+      },
+      {
+        "neighbor_id": "BMC_46",
+        "distance_km": 1.2562,
+        "raw_weight": 0.796055,
+        "weight": 0.189148
+      },
+      {
+        "neighbor_id": "BMC_47",
+        "distance_km": 1.6794,
+        "raw_weight": 0.595453,
+        "weight": 0.141484
+      },
+      {
+        "neighbor_id": "BMC_48",
+        "distance_km": 1.9095,
+        "raw_weight": 0.523706,
+        "weight": 0.124436
+      },
+      {
+        "neighbor_id": "BMC_49",
+        "distance_km": 1.3974,
+        "raw_weight": 0.715609,
+        "weight": 0.170034
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 5.6205,
+        "raw_weight": 0.177919,
+        "weight": 0.042275
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 2.1168,
+        "raw_weight": 0.472407,
+        "weight": 0.112247
+      },
+      {
+        "neighbor_id": "BMC_58",
+        "distance_km": 2.0424,
+        "raw_weight": 0.489618,
+        "weight": 0.116337
+      }
+    ],
+    "BMC_46": [
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 2.0214,
+        "raw_weight": 0.494704,
+        "weight": 0.137477
+      },
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 1.5563,
+        "raw_weight": 0.642567,
+        "weight": 0.178567
+      },
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 1.9545,
+        "raw_weight": 0.511634,
+        "weight": 0.142181
+      },
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 1.2562,
+        "raw_weight": 0.796055,
+        "weight": 0.221221
+      },
+      {
+        "neighbor_id": "BMC_47",
+        "distance_km": 0.8669,
+        "raw_weight": 1.153498,
+        "weight": 0.320553
+      }
+    ],
+    "BMC_47": [
+      {
+        "neighbor_id": "BMC_29",
+        "distance_km": 3.6642,
+        "raw_weight": 0.272909,
+        "weight": 0.068276
+      },
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 1.1596,
+        "raw_weight": 0.862389,
+        "weight": 0.215752
+      },
+      {
+        "neighbor_id": "BMC_31",
+        "distance_km": 1.8217,
+        "raw_weight": 0.548949,
+        "weight": 0.137336
+      },
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 1.6794,
+        "raw_weight": 0.595453,
+        "weight": 0.14897
+      },
+      {
+        "neighbor_id": "BMC_46",
+        "distance_km": 0.8669,
+        "raw_weight": 1.153498,
+        "weight": 0.288581
+      },
+      {
+        "neighbor_id": "BMC_48",
+        "distance_km": 1.7732,
+        "raw_weight": 0.563938,
+        "weight": 0.141086
+      }
+    ],
+    "BMC_48": [
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 1.5182,
+        "raw_weight": 0.658675,
+        "weight": 0.14136
+      },
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 1.9095,
+        "raw_weight": 0.523706,
+        "weight": 0.112394
+      },
+      {
+        "neighbor_id": "BMC_47",
+        "distance_km": 1.7732,
+        "raw_weight": 0.563938,
+        "weight": 0.121028
+      },
+      {
+        "neighbor_id": "BMC_49",
+        "distance_km": 0.9408,
+        "raw_weight": 1.062954,
+        "weight": 0.228123
+      },
+      {
+        "neighbor_id": "BMC_50",
+        "distance_km": 1.5855,
+        "raw_weight": 0.630698,
+        "weight": 0.135356
+      },
+      {
+        "neighbor_id": "BMC_51",
+        "distance_km": 1.0223,
+        "raw_weight": 0.978216,
+        "weight": 0.209937
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 4.1429,
+        "raw_weight": 0.241375,
+        "weight": 0.051802
+      }
+    ],
+    "BMC_49": [
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 1.3974,
+        "raw_weight": 0.715609,
+        "weight": 0.265671
+      },
+      {
+        "neighbor_id": "BMC_48",
+        "distance_km": 0.9408,
+        "raw_weight": 1.062954,
+        "weight": 0.394624
+      },
+      {
+        "neighbor_id": "BMC_50",
+        "distance_km": 1.4737,
+        "raw_weight": 0.678584,
+        "weight": 0.251926
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 4.2294,
+        "raw_weight": 0.236442,
+        "weight": 0.08778
+      }
+    ],
+    "BMC_50": [
+      {
+        "neighbor_id": "BMC_48",
+        "distance_km": 1.5855,
+        "raw_weight": 0.630698,
+        "weight": 0.262669
+      },
+      {
+        "neighbor_id": "BMC_49",
+        "distance_km": 1.4737,
+        "raw_weight": 0.678584,
+        "weight": 0.282612
+      },
+      {
+        "neighbor_id": "BMC_51",
+        "distance_km": 1.3718,
+        "raw_weight": 0.728957,
+        "weight": 0.303591
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 2.7558,
+        "raw_weight": 0.362877,
+        "weight": 0.151128
+      }
+    ],
+    "BMC_51": [
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 1.9291,
+        "raw_weight": 0.518375,
+        "weight": 0.205493
+      },
+      {
+        "neighbor_id": "BMC_48",
+        "distance_km": 1.0223,
+        "raw_weight": 0.978216,
+        "weight": 0.387783
+      },
+      {
+        "neighbor_id": "BMC_50",
+        "distance_km": 1.3718,
+        "raw_weight": 0.728957,
+        "weight": 0.288972
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 3.3665,
+        "raw_weight": 0.29704,
+        "weight": 0.117752
+      }
+    ],
+    "BMC_52": [
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 5.2901,
+        "raw_weight": 0.189031,
+        "weight": 0.047456
+      },
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 5.6205,
+        "raw_weight": 0.177919,
+        "weight": 0.044666
+      },
+      {
+        "neighbor_id": "BMC_48",
+        "distance_km": 4.1429,
+        "raw_weight": 0.241375,
+        "weight": 0.060597
+      },
+      {
+        "neighbor_id": "BMC_49",
+        "distance_km": 4.2294,
+        "raw_weight": 0.236442,
+        "weight": 0.059358
+      },
+      {
+        "neighbor_id": "BMC_50",
+        "distance_km": 2.7558,
+        "raw_weight": 0.362877,
+        "weight": 0.091099
+      },
+      {
+        "neighbor_id": "BMC_51",
+        "distance_km": 3.3665,
+        "raw_weight": 0.29704,
+        "weight": 0.074571
+      },
+      {
+        "neighbor_id": "BMC_53",
+        "distance_km": 2.2103,
+        "raw_weight": 0.452428,
+        "weight": 0.113581
+      },
+      {
+        "neighbor_id": "BMC_54",
+        "distance_km": 3.3903,
+        "raw_weight": 0.294955,
+        "weight": 0.074048
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 5.4894,
+        "raw_weight": 0.182168,
+        "weight": 0.045733
+      },
+      {
+        "neighbor_id": "BMC_80",
+        "distance_km": 4.4808,
+        "raw_weight": 0.223176,
+        "weight": 0.056028
+      },
+      {
+        "neighbor_id": "BMC_82",
+        "distance_km": 2.682,
+        "raw_weight": 0.372852,
+        "weight": 0.093604
+      },
+      {
+        "neighbor_id": "BMC_83",
+        "distance_km": 1.8852,
+        "raw_weight": 0.530446,
+        "weight": 0.133167
+      },
+      {
+        "neighbor_id": "BMC_84",
+        "distance_km": 3.9942,
+        "raw_weight": 0.250364,
+        "weight": 0.062853
+      },
+      {
+        "neighbor_id": "BMC_85",
+        "distance_km": 5.8061,
+        "raw_weight": 0.172232,
+        "weight": 0.043238
+      }
+    ],
+    "BMC_53": [
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 2.2103,
+        "raw_weight": 0.452428,
+        "weight": 0.308283
+      },
+      {
+        "neighbor_id": "BMC_54",
+        "distance_km": 3.3773,
+        "raw_weight": 0.296091,
+        "weight": 0.201756
+      },
+      {
+        "neighbor_id": "BMC_55",
+        "distance_km": 2.1006,
+        "raw_weight": 0.476054,
+        "weight": 0.324382
+      },
+      {
+        "neighbor_id": "BMC_85",
+        "distance_km": 4.1152,
+        "raw_weight": 0.243,
+        "weight": 0.165579
+      }
+    ],
+    "BMC_54": [
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 3.3903,
+        "raw_weight": 0.294955,
+        "weight": 0.194744
+      },
+      {
+        "neighbor_id": "BMC_53",
+        "distance_km": 3.3773,
+        "raw_weight": 0.296091,
+        "weight": 0.195494
+      },
+      {
+        "neighbor_id": "BMC_55",
+        "distance_km": 2.2362,
+        "raw_weight": 0.44719,
+        "weight": 0.295257
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 2.0993,
+        "raw_weight": 0.476344,
+        "weight": 0.314506
+      }
+    ],
+    "BMC_55": [
+      {
+        "neighbor_id": "BMC_53",
+        "distance_km": 2.1006,
+        "raw_weight": 0.476054,
+        "weight": 0.254683
+      },
+      {
+        "neighbor_id": "BMC_54",
+        "distance_km": 2.2362,
+        "raw_weight": 0.44719,
+        "weight": 0.239241
+      },
+      {
+        "neighbor_id": "BMC_56",
+        "distance_km": 2.1197,
+        "raw_weight": 0.471766,
+        "weight": 0.252389
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 3.4525,
+        "raw_weight": 0.289641,
+        "weight": 0.154954
+      },
+      {
+        "neighbor_id": "BMC_85",
+        "distance_km": 5.4185,
+        "raw_weight": 0.184553,
+        "weight": 0.098733
+      }
+    ],
+    "BMC_56": [
+      {
+        "neighbor_id": "BMC_55",
+        "distance_km": 2.1197,
+        "raw_weight": 0.471766,
+        "weight": 0.238097
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 2.095,
+        "raw_weight": 0.47733,
+        "weight": 0.240905
+      },
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 3.5114,
+        "raw_weight": 0.284788,
+        "weight": 0.143731
+      },
+      {
+        "neighbor_id": "BMC_60",
+        "distance_km": 2.4275,
+        "raw_weight": 0.411939,
+        "weight": 0.207903
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 2.9799,
+        "raw_weight": 0.335579,
+        "weight": 0.169364
+      }
+    ],
+    "BMC_57": [
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 2.1168,
+        "raw_weight": 0.472407,
+        "weight": 0.151241
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 5.4894,
+        "raw_weight": 0.182168,
+        "weight": 0.058321
+      },
+      {
+        "neighbor_id": "BMC_54",
+        "distance_km": 2.0993,
+        "raw_weight": 0.476344,
+        "weight": 0.152502
+      },
+      {
+        "neighbor_id": "BMC_55",
+        "distance_km": 3.4525,
+        "raw_weight": 0.289641,
+        "weight": 0.092729
+      },
+      {
+        "neighbor_id": "BMC_56",
+        "distance_km": 2.095,
+        "raw_weight": 0.47733,
+        "weight": 0.152817
+      },
+      {
+        "neighbor_id": "BMC_58",
+        "distance_km": 2.2962,
+        "raw_weight": 0.435501,
+        "weight": 0.139426
+      },
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 2.1278,
+        "raw_weight": 0.469969,
+        "weight": 0.150461
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 3.1233,
+        "raw_weight": 0.320172,
+        "weight": 0.102503
+      }
+    ],
+    "BMC_58": [
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 1.3926,
+        "raw_weight": 0.718087,
+        "weight": 0.202694
+      },
+      {
+        "neighbor_id": "BMC_44",
+        "distance_km": 1.5278,
+        "raw_weight": 0.65452,
+        "weight": 0.184751
+      },
+      {
+        "neighbor_id": "BMC_45",
+        "distance_km": 2.0424,
+        "raw_weight": 0.489618,
+        "weight": 0.138204
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 2.2962,
+        "raw_weight": 0.435501,
+        "weight": 0.122928
+      },
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 1.3582,
+        "raw_weight": 0.736291,
+        "weight": 0.207832
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 1.9658,
+        "raw_weight": 0.508703,
+        "weight": 0.143591
+      }
+    ],
+    "BMC_59": [
+      {
+        "neighbor_id": "BMC_44",
+        "distance_km": 2.3266,
+        "raw_weight": 0.429817,
+        "weight": 0.108423
+      },
+      {
+        "neighbor_id": "BMC_56",
+        "distance_km": 3.5114,
+        "raw_weight": 0.284788,
+        "weight": 0.071839
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 2.1278,
+        "raw_weight": 0.469969,
+        "weight": 0.118551
+      },
+      {
+        "neighbor_id": "BMC_58",
+        "distance_km": 1.3582,
+        "raw_weight": 0.736291,
+        "weight": 0.185732
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 2.2557,
+        "raw_weight": 0.44333,
+        "weight": 0.111832
+      },
+      {
+        "neighbor_id": "BMC_65",
+        "distance_km": 3.0517,
+        "raw_weight": 0.327687,
+        "weight": 0.08266
+      },
+      {
+        "neighbor_id": "BMC_66",
+        "distance_km": 2.4326,
+        "raw_weight": 0.411081,
+        "weight": 0.103697
+      },
+      {
+        "neighbor_id": "BMC_67",
+        "distance_km": 2.4758,
+        "raw_weight": 0.403903,
+        "weight": 0.101886
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 2.1863,
+        "raw_weight": 0.4574,
+        "weight": 0.115381
+      }
+    ],
+    "BMC_60": [
+      {
+        "neighbor_id": "BMC_56",
+        "distance_km": 2.4275,
+        "raw_weight": 0.411939,
+        "weight": 0.269784
+      },
+      {
+        "neighbor_id": "BMC_61",
+        "distance_km": 1.9436,
+        "raw_weight": 0.514503,
+        "weight": 0.336954
+      },
+      {
+        "neighbor_id": "BMC_62",
+        "distance_km": 3.7575,
+        "raw_weight": 0.266137,
+        "weight": 0.174296
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 2.9909,
+        "raw_weight": 0.334345,
+        "weight": 0.218966
+      }
+    ],
+    "BMC_61": [
+      {
+        "neighbor_id": "BMC_60",
+        "distance_km": 1.9436,
+        "raw_weight": 0.514503,
+        "weight": 0.342727
+      },
+      {
+        "neighbor_id": "BMC_62",
+        "distance_km": 2.168,
+        "raw_weight": 0.461251,
+        "weight": 0.307254
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 1.9031,
+        "raw_weight": 0.52545,
+        "weight": 0.350019
+      }
+    ],
+    "BMC_62": [
+      {
+        "neighbor_id": "BMC_60",
+        "distance_km": 3.7575,
+        "raw_weight": 0.266137,
+        "weight": 0.194855
+      },
+      {
+        "neighbor_id": "BMC_61",
+        "distance_km": 2.168,
+        "raw_weight": 0.461251,
+        "weight": 0.33771
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 3.6282,
+        "raw_weight": 0.275619,
+        "weight": 0.201797
+      },
+      {
+        "neighbor_id": "BMC_64",
+        "distance_km": 2.7562,
+        "raw_weight": 0.362813,
+        "weight": 0.265637
+      }
+    ],
+    "BMC_63": [
+      {
+        "neighbor_id": "BMC_56",
+        "distance_km": 2.9799,
+        "raw_weight": 0.335579,
+        "weight": 0.109149
+      },
+      {
+        "neighbor_id": "BMC_57",
+        "distance_km": 3.1233,
+        "raw_weight": 0.320172,
+        "weight": 0.104138
+      },
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 2.2557,
+        "raw_weight": 0.44333,
+        "weight": 0.144196
+      },
+      {
+        "neighbor_id": "BMC_60",
+        "distance_km": 2.9909,
+        "raw_weight": 0.334345,
+        "weight": 0.108748
+      },
+      {
+        "neighbor_id": "BMC_61",
+        "distance_km": 1.9031,
+        "raw_weight": 0.52545,
+        "weight": 0.170906
+      },
+      {
+        "neighbor_id": "BMC_62",
+        "distance_km": 3.6282,
+        "raw_weight": 0.275619,
+        "weight": 0.089647
+      },
+      {
+        "neighbor_id": "BMC_64",
+        "distance_km": 3.0149,
+        "raw_weight": 0.331688,
+        "weight": 0.107884
+      },
+      {
+        "neighbor_id": "BMC_67",
+        "distance_km": 1.9673,
+        "raw_weight": 0.508314,
+        "weight": 0.165332
+      }
+    ],
+    "BMC_64": [
+      {
+        "neighbor_id": "BMC_62",
+        "distance_km": 2.7562,
+        "raw_weight": 0.362813,
+        "weight": 0.223273
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 3.0149,
+        "raw_weight": 0.331688,
+        "weight": 0.204119
+      },
+      {
+        "neighbor_id": "BMC_67",
+        "distance_km": 2.011,
+        "raw_weight": 0.497267,
+        "weight": 0.306015
+      },
+      {
+        "neighbor_id": "BMC_68",
+        "distance_km": 2.3084,
+        "raw_weight": 0.433207,
+        "weight": 0.266593
+      }
+    ],
+    "BMC_65": [
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 3.0517,
+        "raw_weight": 0.327687,
+        "weight": 0.103543
+      },
+      {
+        "neighbor_id": "BMC_66",
+        "distance_km": 1.1814,
+        "raw_weight": 0.846455,
+        "weight": 0.267463
+      },
+      {
+        "neighbor_id": "BMC_68",
+        "distance_km": 2.1786,
+        "raw_weight": 0.459006,
+        "weight": 0.145037
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 1.7146,
+        "raw_weight": 0.583231,
+        "weight": 0.184289
+      },
+      {
+        "neighbor_id": "BMC_71",
+        "distance_km": 1.7385,
+        "raw_weight": 0.575202,
+        "weight": 0.181752
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 2.6797,
+        "raw_weight": 0.373176,
+        "weight": 0.117916
+      }
+    ],
+    "BMC_66": [
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 2.4326,
+        "raw_weight": 0.411081,
+        "weight": 0.152133
+      },
+      {
+        "neighbor_id": "BMC_65",
+        "distance_km": 1.1814,
+        "raw_weight": 0.846455,
+        "weight": 0.313257
+      },
+      {
+        "neighbor_id": "BMC_67",
+        "distance_km": 1.0374,
+        "raw_weight": 0.963928,
+        "weight": 0.356731
+      },
+      {
+        "neighbor_id": "BMC_68",
+        "distance_km": 2.0805,
+        "raw_weight": 0.48065,
+        "weight": 0.177879
+      }
+    ],
+    "BMC_67": [
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 2.4758,
+        "raw_weight": 0.403903,
+        "weight": 0.144217
+      },
+      {
+        "neighbor_id": "BMC_63",
+        "distance_km": 1.9673,
+        "raw_weight": 0.508314,
+        "weight": 0.181498
+      },
+      {
+        "neighbor_id": "BMC_64",
+        "distance_km": 2.011,
+        "raw_weight": 0.497267,
+        "weight": 0.177553
+      },
+      {
+        "neighbor_id": "BMC_66",
+        "distance_km": 1.0374,
+        "raw_weight": 0.963928,
+        "weight": 0.344178
+      },
+      {
+        "neighbor_id": "BMC_68",
+        "distance_km": 2.3405,
+        "raw_weight": 0.427253,
+        "weight": 0.152554
+      }
+    ],
+    "BMC_68": [
+      {
+        "neighbor_id": "BMC_64",
+        "distance_km": 2.3084,
+        "raw_weight": 0.433207,
+        "weight": 0.202358
+      },
+      {
+        "neighbor_id": "BMC_65",
+        "distance_km": 2.1786,
+        "raw_weight": 0.459006,
+        "weight": 0.214409
+      },
+      {
+        "neighbor_id": "BMC_66",
+        "distance_km": 2.0805,
+        "raw_weight": 0.48065,
+        "weight": 0.22452
+      },
+      {
+        "neighbor_id": "BMC_67",
+        "distance_km": 2.3405,
+        "raw_weight": 0.427253,
+        "weight": 0.199577
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 2.9353,
+        "raw_weight": 0.340676,
+        "weight": 0.159135
+      }
+    ],
+    "BMC_69": [
+      {
+        "neighbor_id": "BMC_38",
+        "distance_km": 0.9353,
+        "raw_weight": 1.069183,
+        "weight": 0.152923
+      },
+      {
+        "neighbor_id": "BMC_39",
+        "distance_km": 1.0944,
+        "raw_weight": 0.913724,
+        "weight": 0.130688
+      },
+      {
+        "neighbor_id": "BMC_41",
+        "distance_km": 0.5416,
+        "raw_weight": 1.846228,
+        "weight": 0.264061
+      },
+      {
+        "neighbor_id": "BMC_44",
+        "distance_km": 1.0034,
+        "raw_weight": 0.996603,
+        "weight": 0.142542
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 1.1644,
+        "raw_weight": 0.858817,
+        "weight": 0.122834
+      },
+      {
+        "neighbor_id": "BMC_71",
+        "distance_km": 0.765,
+        "raw_weight": 1.307105,
+        "weight": 0.186952
+      }
+    ],
+    "BMC_70": [
+      {
+        "neighbor_id": "BMC_41",
+        "distance_km": 1.6466,
+        "raw_weight": 0.607304,
+        "weight": 0.109066
+      },
+      {
+        "neighbor_id": "BMC_43",
+        "distance_km": 2.1065,
+        "raw_weight": 0.474717,
+        "weight": 0.085255
+      },
+      {
+        "neighbor_id": "BMC_44",
+        "distance_km": 0.9283,
+        "raw_weight": 1.07721,
+        "weight": 0.193456
+      },
+      {
+        "neighbor_id": "BMC_58",
+        "distance_km": 1.9658,
+        "raw_weight": 0.508703,
+        "weight": 0.091358
+      },
+      {
+        "neighbor_id": "BMC_59",
+        "distance_km": 2.1863,
+        "raw_weight": 0.4574,
+        "weight": 0.082145
+      },
+      {
+        "neighbor_id": "BMC_65",
+        "distance_km": 1.7146,
+        "raw_weight": 0.583231,
+        "weight": 0.104743
+      },
+      {
+        "neighbor_id": "BMC_69",
+        "distance_km": 1.1644,
+        "raw_weight": 0.858817,
+        "weight": 0.154235
+      },
+      {
+        "neighbor_id": "BMC_71",
+        "distance_km": 0.9992,
+        "raw_weight": 1.000849,
+        "weight": 0.179743
+      }
+    ],
+    "BMC_71": [
+      {
+        "neighbor_id": "BMC_38",
+        "distance_km": 0.7633,
+        "raw_weight": 1.310029,
+        "weight": 0.290823
+      },
+      {
+        "neighbor_id": "BMC_65",
+        "distance_km": 1.7385,
+        "raw_weight": 0.575202,
+        "weight": 0.127693
+      },
+      {
+        "neighbor_id": "BMC_69",
+        "distance_km": 0.765,
+        "raw_weight": 1.307105,
+        "weight": 0.290174
+      },
+      {
+        "neighbor_id": "BMC_70",
+        "distance_km": 0.9992,
+        "raw_weight": 1.000849,
+        "weight": 0.222186
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 3.2115,
+        "raw_weight": 0.311377,
+        "weight": 0.069125
+      }
+    ],
+    "BMC_72": [
+      {
+        "neighbor_id": "BMC_73",
+        "distance_km": 2.7024,
+        "raw_weight": 0.370041,
+        "weight": 0.213697
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 2.2678,
+        "raw_weight": 0.440957,
+        "weight": 0.254651
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 1.6142,
+        "raw_weight": 0.619483,
+        "weight": 0.357749
+      },
+      {
+        "neighbor_id": "BMC_78",
+        "distance_km": 3.3208,
+        "raw_weight": 0.301133,
+        "weight": 0.173903
+      }
+    ],
+    "BMC_73": [
+      {
+        "neighbor_id": "BMC_72",
+        "distance_km": 2.7024,
+        "raw_weight": 0.370041,
+        "weight": 0.130861
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 2.3983,
+        "raw_weight": 0.416964,
+        "weight": 0.147455
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 1.2345,
+        "raw_weight": 0.810036,
+        "weight": 0.286461
+      },
+      {
+        "neighbor_id": "BMC_77",
+        "distance_km": 1.7387,
+        "raw_weight": 0.575129,
+        "weight": 0.203388
+      },
+      {
+        "neighbor_id": "BMC_78",
+        "distance_km": 1.5254,
+        "raw_weight": 0.655567,
+        "weight": 0.231835
+      }
+    ],
+    "BMC_74": [
+      {
+        "neighbor_id": "BMC_37",
+        "distance_km": 2.9075,
+        "raw_weight": 0.343937,
+        "weight": 0.115713
+      },
+      {
+        "neighbor_id": "BMC_38",
+        "distance_km": 3.0987,
+        "raw_weight": 0.322714,
+        "weight": 0.108573
+      },
+      {
+        "neighbor_id": "BMC_65",
+        "distance_km": 2.6797,
+        "raw_weight": 0.373176,
+        "weight": 0.12555
+      },
+      {
+        "neighbor_id": "BMC_68",
+        "distance_km": 2.9353,
+        "raw_weight": 0.340676,
+        "weight": 0.114616
+      },
+      {
+        "neighbor_id": "BMC_71",
+        "distance_km": 3.2115,
+        "raw_weight": 0.311377,
+        "weight": 0.104758
+      },
+      {
+        "neighbor_id": "BMC_72",
+        "distance_km": 2.2678,
+        "raw_weight": 0.440957,
+        "weight": 0.148354
+      },
+      {
+        "neighbor_id": "BMC_73",
+        "distance_km": 2.3983,
+        "raw_weight": 0.416964,
+        "weight": 0.140282
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 2.3667,
+        "raw_weight": 0.422532,
+        "weight": 0.142155
+      }
+    ],
+    "BMC_75": [
+      {
+        "neighbor_id": "BMC_01",
+        "distance_km": 3.8745,
+        "raw_weight": 0.258095,
+        "weight": 0.096406
+      },
+      {
+        "neighbor_id": "BMC_06",
+        "distance_km": 3.3272,
+        "raw_weight": 0.300554,
+        "weight": 0.112266
+      },
+      {
+        "neighbor_id": "BMC_12",
+        "distance_km": 2.1431,
+        "raw_weight": 0.466622,
+        "weight": 0.174297
+      },
+      {
+        "neighbor_id": "BMC_13",
+        "distance_km": 2.4938,
+        "raw_weight": 0.400994,
+        "weight": 0.149783
+      },
+      {
+        "neighbor_id": "BMC_77",
+        "distance_km": 2.2674,
+        "raw_weight": 0.441042,
+        "weight": 0.164742
+      },
+      {
+        "neighbor_id": "BMC_78",
+        "distance_km": 2.3072,
+        "raw_weight": 0.433425,
+        "weight": 0.161897
+      },
+      {
+        "neighbor_id": "BMC_79",
+        "distance_km": 2.6565,
+        "raw_weight": 0.376432,
+        "weight": 0.140608
+      }
+    ],
+    "BMC_76": [
+      {
+        "neighbor_id": "BMC_16",
+        "distance_km": 2.8999,
+        "raw_weight": 0.344843,
+        "weight": 0.083555
+      },
+      {
+        "neighbor_id": "BMC_18",
+        "distance_km": 3.7487,
+        "raw_weight": 0.266759,
+        "weight": 0.064635
+      },
+      {
+        "neighbor_id": "BMC_37",
+        "distance_km": 3.1874,
+        "raw_weight": 0.313731,
+        "weight": 0.076016
+      },
+      {
+        "neighbor_id": "BMC_72",
+        "distance_km": 1.6142,
+        "raw_weight": 0.619483,
+        "weight": 0.150099
+      },
+      {
+        "neighbor_id": "BMC_73",
+        "distance_km": 1.2345,
+        "raw_weight": 0.810036,
+        "weight": 0.19627
+      },
+      {
+        "neighbor_id": "BMC_74",
+        "distance_km": 2.3667,
+        "raw_weight": 0.422532,
+        "weight": 0.102378
+      },
+      {
+        "neighbor_id": "BMC_77",
+        "distance_km": 2.3857,
+        "raw_weight": 0.419164,
+        "weight": 0.101562
+      },
+      {
+        "neighbor_id": "BMC_78",
+        "distance_km": 1.762,
+        "raw_weight": 0.567536,
+        "weight": 0.137513
+      },
+      {
+        "neighbor_id": "BMC_79",
+        "distance_km": 2.7543,
+        "raw_weight": 0.363072,
+        "weight": 0.087971
+      }
+    ],
+    "BMC_77": [
+      {
+        "neighbor_id": "BMC_12",
+        "distance_km": 0.8182,
+        "raw_weight": 1.222264,
+        "weight": 0.264073
+      },
+      {
+        "neighbor_id": "BMC_16",
+        "distance_km": 1.4289,
+        "raw_weight": 0.699818,
+        "weight": 0.151197
+      },
+      {
+        "neighbor_id": "BMC_73",
+        "distance_km": 1.7387,
+        "raw_weight": 0.575129,
+        "weight": 0.124258
+      },
+      {
+        "neighbor_id": "BMC_75",
+        "distance_km": 2.2674,
+        "raw_weight": 0.441042,
+        "weight": 0.095288
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 2.3857,
+        "raw_weight": 0.419164,
+        "weight": 0.090561
+      },
+      {
+        "neighbor_id": "BMC_78",
+        "distance_km": 0.7867,
+        "raw_weight": 1.271088,
+        "weight": 0.274622
+      }
+    ],
+    "BMC_78": [
+      {
+        "neighbor_id": "BMC_72",
+        "distance_km": 3.3208,
+        "raw_weight": 0.301133,
+        "weight": 0.082811
+      },
+      {
+        "neighbor_id": "BMC_73",
+        "distance_km": 1.5254,
+        "raw_weight": 0.655567,
+        "weight": 0.180279
+      },
+      {
+        "neighbor_id": "BMC_75",
+        "distance_km": 2.3072,
+        "raw_weight": 0.433425,
+        "weight": 0.11919
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 1.762,
+        "raw_weight": 0.567536,
+        "weight": 0.156071
+      },
+      {
+        "neighbor_id": "BMC_77",
+        "distance_km": 0.7867,
+        "raw_weight": 1.271088,
+        "weight": 0.349545
+      },
+      {
+        "neighbor_id": "BMC_79",
+        "distance_km": 2.453,
+        "raw_weight": 0.407658,
+        "weight": 0.112105
+      }
+    ],
+    "BMC_79": [
+      {
+        "neighbor_id": "BMC_75",
+        "distance_km": 2.6565,
+        "raw_weight": 0.376432,
+        "weight": 0.328142
+      },
+      {
+        "neighbor_id": "BMC_76",
+        "distance_km": 2.7543,
+        "raw_weight": 0.363072,
+        "weight": 0.316496
+      },
+      {
+        "neighbor_id": "BMC_78",
+        "distance_km": 2.453,
+        "raw_weight": 0.407658,
+        "weight": 0.355362
+      }
+    ],
+    "BMC_80": [
+      {
+        "neighbor_id": "BMC_29",
+        "distance_km": 2.0319,
+        "raw_weight": 0.492158,
+        "weight": 0.223944
+      },
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 2.3058,
+        "raw_weight": 0.433692,
+        "weight": 0.197341
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 4.4808,
+        "raw_weight": 0.223176,
+        "weight": 0.101551
+      },
+      {
+        "neighbor_id": "BMC_81",
+        "distance_km": 4.177,
+        "raw_weight": 0.239405,
+        "weight": 0.108935
+      },
+      {
+        "neighbor_id": "BMC_82",
+        "distance_km": 1.8583,
+        "raw_weight": 0.538115,
+        "weight": 0.244856
+      },
+      {
+        "neighbor_id": "BMC_83",
+        "distance_km": 3.6882,
+        "raw_weight": 0.271136,
+        "weight": 0.123374
+      }
+    ],
+    "BMC_81": [
+      {
+        "neighbor_id": "BMC_29",
+        "distance_km": 4.7151,
+        "raw_weight": 0.212086,
+        "weight": 0.198197
+      },
+      {
+        "neighbor_id": "BMC_80",
+        "distance_km": 4.177,
+        "raw_weight": 0.239405,
+        "weight": 0.223727
+      },
+      {
+        "neighbor_id": "BMC_82",
+        "distance_km": 4.3402,
+        "raw_weight": 0.230406,
+        "weight": 0.215317
+      },
+      {
+        "neighbor_id": "BMC_83",
+        "distance_km": 4.4872,
+        "raw_weight": 0.222855,
+        "weight": 0.208261
+      },
+      {
+        "neighbor_id": "BMC_84",
+        "distance_km": 6.0486,
+        "raw_weight": 0.165326,
+        "weight": 0.154499
+      }
+    ],
+    "BMC_82": [
+      {
+        "neighbor_id": "BMC_30",
+        "distance_km": 3.3872,
+        "raw_weight": 0.295228,
+        "weight": 0.150928
+      },
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 2.682,
+        "raw_weight": 0.372852,
+        "weight": 0.190611
+      },
+      {
+        "neighbor_id": "BMC_80",
+        "distance_km": 1.8583,
+        "raw_weight": 0.538115,
+        "weight": 0.275097
+      },
+      {
+        "neighbor_id": "BMC_81",
+        "distance_km": 4.3402,
+        "raw_weight": 0.230406,
+        "weight": 0.117789
+      },
+      {
+        "neighbor_id": "BMC_83",
+        "distance_km": 1.925,
+        "raw_weight": 0.519488,
+        "weight": 0.265575
+      }
+    ],
+    "BMC_83": [
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 1.8852,
+        "raw_weight": 0.530446,
+        "weight": 0.287326
+      },
+      {
+        "neighbor_id": "BMC_80",
+        "distance_km": 3.6882,
+        "raw_weight": 0.271136,
+        "weight": 0.146866
+      },
+      {
+        "neighbor_id": "BMC_81",
+        "distance_km": 4.4872,
+        "raw_weight": 0.222855,
+        "weight": 0.120714
+      },
+      {
+        "neighbor_id": "BMC_82",
+        "distance_km": 1.925,
+        "raw_weight": 0.519488,
+        "weight": 0.28139
+      },
+      {
+        "neighbor_id": "BMC_84",
+        "distance_km": 3.3088,
+        "raw_weight": 0.302223,
+        "weight": 0.163705
+      }
+    ],
+    "BMC_84": [
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 3.9942,
+        "raw_weight": 0.250364,
+        "weight": 0.283358
+      },
+      {
+        "neighbor_id": "BMC_81",
+        "distance_km": 6.0486,
+        "raw_weight": 0.165326,
+        "weight": 0.187113
+      },
+      {
+        "neighbor_id": "BMC_83",
+        "distance_km": 3.3088,
+        "raw_weight": 0.302223,
+        "weight": 0.342051
+      },
+      {
+        "neighbor_id": "BMC_85",
+        "distance_km": 6.0369,
+        "raw_weight": 0.165648,
+        "weight": 0.187478
+      }
+    ],
+    "BMC_85": [
+      {
+        "neighbor_id": "BMC_52",
+        "distance_km": 5.8061,
+        "raw_weight": 0.172232,
+        "weight": 0.225013
+      },
+      {
+        "neighbor_id": "BMC_53",
+        "distance_km": 4.1152,
+        "raw_weight": 0.243,
+        "weight": 0.317467
+      },
+      {
+        "neighbor_id": "BMC_55",
+        "distance_km": 5.4185,
+        "raw_weight": 0.184553,
+        "weight": 0.241109
+      },
+      {
+        "neighbor_id": "BMC_84",
+        "distance_km": 6.0369,
+        "raw_weight": 0.165648,
+        "weight": 0.216411
+      }
+    ]
+  }
+}

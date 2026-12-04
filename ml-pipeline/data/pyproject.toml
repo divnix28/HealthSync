@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "health-data-pipeline"
+version = "0.1.0"
+description = "City-agnostic GIS contracts, weather/AQI ingestion, synthetic epidemiology, and adaptive signal sanitizer for HealthSync"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "geopandas>=1.0.0",
+    "shapely>=2.0.0",
+    "pyproj>=3.6.0",
+    "scikit-learn>=1.4.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "requests>=2.31.0",
+    "psycopg2-binary>=2.9.9",
+    "pyarrow>=15.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools]
+packages = ["health_data_pipeline"]
+
+[tool.setuptools.package-dir]
+health_data_pipeline = "."

@@ -1,0 +1,13 @@
+# Ignore locally generated multi-MB synthetic datasets and runtime caches
+generated/
+*.parquet
+*.csv
+*.sqlite
+*.db
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
