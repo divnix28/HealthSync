@@ -21,6 +21,9 @@ import type {
   NeedType,
   PatientConsentsResponse,
   PatientConsentToken,
+  PharmacyDailyLogBatchRequest,
+  PharmacyDailyLogEntry,
+  PharmacyDailyLogResponse,
   RegionMetaResponse,
   ReserveBedRequest,
   ReserveBedResponse,
@@ -401,4 +404,20 @@ export async function completeConsultation(
       signal,
     },
   );
+}
+
+// ---------------------------------------------------------------------------
+// Offline-Ready Pharmacy / Lab Daily Log Sync (Member 4)
+// ---------------------------------------------------------------------------
+
+export async function submitPharmacyDailyLog(
+  payload: PharmacyDailyLogEntry | PharmacyDailyLogBatchRequest,
+  signal?: AbortSignal,
+): Promise<PharmacyDailyLogResponse> {
+  return apiRequest<PharmacyDailyLogResponse>('/api/v1/pharmacy/daily-log', {
+    method: 'POST',
+    body: payload,
+    signal,
+    timeoutMs: 15_000,
+  });
 }

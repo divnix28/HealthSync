@@ -33,9 +33,11 @@ export {
   resolveWardByCoordinates,
   revokePatientConsent,
   searchLocalities,
+  submitPharmacyDailyLog,
 } from './adapters/careApi';
 
 export * from './adapters/types';
 export * from './patient';
 export * from './consult';
 export * from './doctor';
+export * from './pharmacy';

@@ -360,3 +360,62 @@ export interface CompleteConsultationResponse {
   consent_closed: boolean;
   completed_at: string;
 }
+
+// ---------------------------------------------------------------------------
+// Offline-Ready Pharmacy / Lab Daily Log Sync (matches Member 4 schemas)
+// ---------------------------------------------------------------------------
+
+export interface PharmacyDailyLogEntry {
+  idempotency_key: string;
+  record_date: string;
+  ward_id?: string | null;
+  otc_paracetamol?: number;
+  otc_ors?: number;
+  otc_inhalers?: number;
+  otc_antibiotics?: number;
+  lab_tests_total?: number;
+  lab_positive_dengue?: number;
+  lab_positive_respiratory?: number;
+  lab_positive_waterborne?: number;
+  inventory_on_hand?: Record<string, number>;
+}
+
+export interface PharmacyDailyLogBatchRequest {
+  entries: PharmacyDailyLogEntry[];
+}
+
+export interface SignalQuarantineDetail {
+  metric: string;
+  value: number;
+  status: 'accepted' | 'quarantined';
+  reason?: string | null;
+  modified_z_score?: number | null;
+  baseline_median?: number | null;
+}
+
+export type PharmacyLogSyncStatus =
+  | 'accepted'
+  | 'duplicate_skipped'
+  | 'quarantined'
+  | 'partial_quarantine';
+
+export interface PharmacyDailyLogResultItem {
+  idempotency_key: string;
+  record_date: string;
+  ward_id: string;
+  status: PharmacyLogSyncStatus;
+  inventory_updated: boolean;
+  quarantined_metrics: SignalQuarantineDetail[];
+  signal_results: SignalQuarantineDetail[];
+  reason?: string | null;
+}
+
+export interface PharmacyDailyLogResponse {
+  facility_id: string;
+  ward_id: string;
+  processed_count: number;
+  accepted_count: number;
+  duplicate_count: number;
+  quarantined_count: number;
+  results: PharmacyDailyLogResultItem[];
+}
