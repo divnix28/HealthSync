@@ -26,7 +26,7 @@ export default function AuthorityDashboard() {
       <div className="flex flex-wrap gap-2">{hits.map((h) => <button key={h.ward_id + (h.name || '')} className="btn-ghost" onClick={() => { setSelected(h.ward_id); setHits([]); }}>{h.name || h.ward_name || h.ward_id}</button>)}</div>
       {fc.error && <Status q={fc} />}
       <Status q={geo}>{geo.data && <WardMap geo={geo.data} tiers={tiers} selected={selected} onSelect={setSelected} />}</Status>
-      <ul className="flex flex-wrap gap-4 text-sm">{Object.entries(TIERS).map(([k, [c, l]]) => <li key={k}><span className="mr-1 inline-block h-3 w-3 align-middle" style={k === 'amber_spillover' ? { border: `2px dashed ${c}` } : { background: c }} />{l} ({Object.values(tiers).filter((t) => t === k).length})</li>)}</ul>
+      <ul className="flex flex-wrap gap-4 text-sm">{Object.entries(TIERS).map(([k, [c, l]]) => <li key={k}><span className="mr-1 inline-block h-3 w-3 align-middle" style={k === 'amber_spillover' ? { border: `2px dashed ${c}` } : { background: c }} />{l} ({Object.values(tiers).filter((t) => TIERS[t] === TIERS[k]).length})</li>)}</ul>
       {ward && <WardDrawer ward={ward} forecast={byId[selected]} disease={disease} onClose={() => setSelected(null)} />}
     </div>
   );

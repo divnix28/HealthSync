@@ -1,6 +1,8 @@
 import L from 'leaflet';
 import { useEffect, useRef } from 'react';
 export const TIERS = { normal: ['#2f9e62', 'Normal'], amber_local: ['#f0a202', 'Rising locally'], amber_spillover: ['#f0a202', 'Spillover from neighbours'], red_surge: ['#d7263d', 'Surge'] };
+// ML may send "green" for normal; non-enumerable so the legend shows it once.
+Object.defineProperty(TIERS, 'green', { value: TIERS.normal });
 export default function WardMap({ geo, tiers, selected, onSelect }) {
   const el = useRef(), map = useRef(), layer = useRef(), pick = useRef(onSelect);
   pick.current = onSelect;
