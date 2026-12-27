@@ -313,3 +313,50 @@ export interface RevokeConsentResponse {
   status: ConsentStatus;
   revoked_at: string;
 }
+
+// ---------------------------------------------------------------------------
+// Unified Cross-Hospital Doctor Workspace (matches Member 4 schemas)
+// ---------------------------------------------------------------------------
+
+export interface DoctorQueueItem {
+  consultation_id: string;
+  patient_ref: string;
+  hospital_id: string;
+  slot_start: string;
+  slot_end: string;
+  status: string;
+  jitsi_room_url: string;
+  consent_active: boolean;
+  consent_expires_at: string | null;
+  triage_summary: TriageClinicalSummary | Record<string, unknown> | null;
+}
+
+export interface DoctorQueueResponse {
+  doctor_id: string;
+  count: number;
+  queue: DoctorQueueItem[];
+}
+
+export interface PrescriptionItem {
+  medication: string;
+  dosage: string;
+  frequency: string;
+  duration_days: number;
+  instructions?: string | null;
+}
+
+export interface CompleteConsultationRequest {
+  clinical_notes: string;
+  assessment_summary: string;
+  prescriptions: PrescriptionItem[];
+  follow_up_days?: number | null;
+  referral_needed: boolean;
+}
+
+export interface CompleteConsultationResponse {
+  consultation_id: string;
+  prescription_id: string;
+  status: string;
+  consent_closed: boolean;
+  completed_at: string;
+}

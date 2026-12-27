@@ -23,7 +23,9 @@ export type {
 export {
   assessTriage,
   bookConsultation,
+  completeConsultation,
   fetchAvailableDoctors,
+  fetchDoctorQueue,
   fetchPatientConsents,
   fetchRankedHospitals,
   fetchRegionMeta,
@@ -35,3 +37,5 @@ export {
 
 export * from './adapters/types';
 export * from './patient';
+export * from './consult';
+export * from './doctor';

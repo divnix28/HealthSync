@@ -11,8 +11,11 @@ import type {
   AvailableDoctorsResponse,
   BookConsultationRequest,
   BookConsultationResponse,
+  CompleteConsultationRequest,
+  CompleteConsultationResponse,
   ConsentAuditLogEntry,
   ConsentStatus,
+  DoctorQueueResponse,
   HospitalRoutingResponse,
   LocalitySearchResult,
   NeedType,
@@ -370,6 +373,31 @@ export async function revokePatientConsent(
     `/api/v1/patient/consents/${encodeURIComponent(tokenId)}/revoke`,
     {
       method: 'POST',
+      signal,
+    },
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Unified Cross-Hospital Doctor Workspace (Member 4)
+// ---------------------------------------------------------------------------
+
+export async function fetchDoctorQueue(
+  signal?: AbortSignal,
+): Promise<DoctorQueueResponse> {
+  return apiRequest<DoctorQueueResponse>('/api/v1/doctor/queue', { signal });
+}
+
+export async function completeConsultation(
+  consultationId: string,
+  payload: CompleteConsultationRequest,
+  signal?: AbortSignal,
+): Promise<CompleteConsultationResponse> {
+  return apiRequest<CompleteConsultationResponse>(
+    `/api/v1/consultations/${encodeURIComponent(consultationId)}/complete`,
+    {
+      method: 'POST',
+      body: payload,
       signal,
     },
   );
